@@ -30,6 +30,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Angle Between 3D Vectors | Compute the angle between two 3D vectors in NumPy with clamped cosine values and safe handling of zero norms. | https://www.tensortonic.com/problems/angle-between-3d |
 | Compute AUC (Area Under ROC) | Calculate binary-classification ROC AUC from false-positive and true-positive rates using trapezoidal integration. | https://www.tensortonic.com/problems/auc |
 | Autocorrelation | Compute normalized time-series autocorrelation across a requested range of lags, including constant-series handling. | https://www.tensortonic.com/problems/autocorrelation |
+| Train a Tiny Micrograd MLP | Train a supplied scalar-output MLP with manual reverse-mode differentiation and deterministic gradient descent. | https://www.tensortonic.com/problems/autograd-l08-train-tiny-micrograd-mlp |
 | Average Pooling 2D | Apply non-overlapping 2D average pooling to rectangular feature maps while discarding incomplete edge windows. | https://www.tensortonic.com/problems/average-pooling-2d |
 | Bag-of-Words Vector | Build a NumPy bag-of-words count vector from an ordered vocabulary while ignoring out-of-vocabulary tokens. | https://www.tensortonic.com/problems/bag-of-words |
 | Baseline Predictor | Predict collaborative-filtering ratings from the global mean plus user and item rating biases. | https://www.tensortonic.com/problems/baseline-predictor |
@@ -221,6 +222,23 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Word Count Dictionary | Count token occurrences in text and return a dictionary mapping each distinct word to its frequency. | https://www.tensortonic.com/problems/word-count-dict |
 | Xavier Initialization | Scale raw weights into the Xavier uniform range using a bound derived from fan-in and fan-out. | https://www.tensortonic.com/problems/xavier-initialization |
 | Implement z-Score Standardization | Standardize NumPy features to zero mean and unit variance with explicit handling for constant columns. | https://www.tensortonic.com/problems/zscore-standardization |
+| Per-Class Sensitivity and Precision |  | https://www.tensortonic.com/projects/ecg-heartbeat/ecg-class-metrics |
+| Build an MCP Tool Descriptor |  | https://www.tensortonic.com/projects/mcp-server/mcp-build-tool |
+| Dispatch an MCP Tool Call |  | https://www.tensortonic.com/projects/mcp-server/mcp-dispatch-tool |
+| Validate Tool Arguments |  | https://www.tensortonic.com/projects/mcp-server/mcp-validate-arguments |
+| Build an MCP Request |  | https://www.tensortonic.com/projects/mcp-server/mcp-validate-request |
+| Build Grounded Context |  | https://www.tensortonic.com/projects/rag-agent/rag-build-context |
+| Validate Citations Against Retrieved Evidence |  | https://www.tensortonic.com/projects/rag-agent/rag-cited-answer |
+| Create Searchable Chunk Embeddings |  | https://www.tensortonic.com/projects/rag-agent/rag-create-text-embedding |
+| Split Documents into Retrieval Chunks |  | https://www.tensortonic.com/projects/rag-agent/rag-load-documents |
+| Evaluate Whether Retrieval Found the Expected Evidence |  | https://www.tensortonic.com/projects/rag-agent/rag-recall-at-k |
+| Retrieve the Most Relevant Chunks |  | https://www.tensortonic.com/projects/rag-agent/rag-retrieve-top-k |
+| Advance the Agent State |  | https://www.tensortonic.com/projects/react-agent/react-advance-state |
+| Authorize a Tool Call |  | https://www.tensortonic.com/projects/react-agent/react-authorize-tool |
+| Dispatch a Tool Call |  | https://www.tensortonic.com/projects/react-agent/react-dispatch-tool |
+| Evaluate an Agent Trajectory |  | https://www.tensortonic.com/projects/react-agent/react-evaluate-trajectory |
+| Parse a ReAct Step |  | https://www.tensortonic.com/projects/react-agent/react-parse-step |
+| Run the ReAct Loop |  | https://www.tensortonic.com/projects/react-agent/react-run-loop |
 | Masked Language Modeling | Implement BERT masked language modeling with the 80-10-10 replacement strategy, training labels, and vocabulary logits. | https://www.tensortonic.com/research/bert/bert-masked-lm |
 | Next Sentence Prediction | Create BERT next-sentence prediction pairs and compute binary classification logits for IsNext and NotNext examples. | https://www.tensortonic.com/research/bert/bert-nsp |
 | Segment Embeddings | Build BERT input embeddings by summing learned token, position, and sentence-segment embedding vectors. | https://www.tensortonic.com/research/bert/bert-segment-embedding |
