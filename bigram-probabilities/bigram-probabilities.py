@@ -1,29 +1,10 @@
-from collections import defaultdict
+import numpy as np
 
 def bigram_probabilities(tokens):
-    """
-    Returns:
-      counts: dict mapping (w1, w2) -> integer count
-      probs: dict mapping (w1, w2) -> float P(w2 | w1) with add-1 smoothing
-    """
-    counts = defaultdict(int)
-    unigram_counts = defaultdict(int)
-
-    # Count bigrams and first-word occurrences
-    for i in range(len(tokens) - 1):
-        w1, w2 = tokens[i], tokens[i + 1]
-        counts[(w1, w2)] += 1
-        unigram_counts[w1] += 1
-
     vocab = sorted(set(tokens))
-    V = len(vocab)
-
-    probs = {}
-
-    # Compute probabilities for ALL possible bigrams
-    for w1 in vocab:
-        for w2 in vocab:
-            c = counts[(w1, w2)]  # 0 if unseen
-            probs[(w1, w2)] = (c + 1) / (unigram_counts[w1] + V)
-
-    return dict(counts), probs
+    token_index = {token: index for index, token in enumerate(vocab)}
+    counts = np.zeros((len(vocab), len(vocab)), dtype=int)
+    for first, second in zip(tokens[:-1], tokens[1:]):
+        counts[token_index[first], token_index[second]] += 1
+    probabilities = (counts + 1) / (counts.sum(axis=1, keepdims=True) + len(vocab))
+    return {"vocab": vocab, "counts": counts, "probabilities": probabilities}
